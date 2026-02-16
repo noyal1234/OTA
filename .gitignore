@@ -1,0 +1,30 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Sensitive data
+.env
+ca/*.key
+ca/*.csr
+keys/
+
+# Data and large binaries
+*.bin
+uploads/
+downloads/
+ota_server.db
+ota.log
+
+# IDE and Project tools
+.agent/
+.vscode/
+.idea/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
