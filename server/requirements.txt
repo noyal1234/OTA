@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+paho-mqtt
+psycopg2-binary
+python-multipart
+aiosqlite
+cryptography

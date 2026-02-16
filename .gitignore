@@ -9,16 +9,21 @@ dist/
 
 # Sensitive data
 .env
-ca/*.key
-ca/*.csr
+**/*.key
+**/*.csr
 keys/
 
 # Data and large binaries
 *.bin
 uploads/
 downloads/
-ota_server.db
-ota.log
+*.db
+*.log
+
+# Infrastructure data
+infrastructure/mosquitto/data/
+infrastructure/mosquitto/log/
+infrastructure/mosquitto/certs/
 
 # IDE and Project tools
 .agent/
